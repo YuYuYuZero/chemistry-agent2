@@ -1,0 +1,107 @@
+# zh<TAB>en synonyms (| separates alternatives). Used ONLY for query expansion in kbqa.py search.
+# Extend freely; lines starting with # are ignored. Domain: chemistry / materials / lab management.
+比表面积	specific surface area|surface area|bet
+孔容	pore volume
+孔径	pore size|pore diameter
+转化率	conversion
+选择性	selectivity
+产率	yield
+收率	yield
+纯度	purity
+浓度	concentration
+温度	temperature|°c
+时间	time|duration|h|min
+干燥	drying|dry|dried
+真空	vacuum
+焙烧	calcination|calcined|calcine
+煅烧	calcination|calcined
+烧结	sintering
+退火	annealing|anneal
+脱气	degas|degassing|outgas
+研磨	grinding|milling|ground
+过筛	sieve|sieving|mesh
+晶粒尺寸	crystallite size|grain size
+粒径	particle size
+晶相	crystal phase|phase
+衍射	diffraction|xrd
+光谱	spectrum|spectra|spectroscopy
+红外	infrared|ir|ftir
+拉曼	raman
+紫外	uv|uv-vis
+核磁	nmr
+质谱	mass spectrometry|ms
+色谱	chromatography|hplc|gc
+电镜	electron microscopy|sem|tem
+透射电镜	tem|transmission electron microscopy
+扫描电镜	sem|scanning electron microscopy
+支持膜	support film|grid|carbon film
+催化剂	catalyst
+负载量	loading
+载体	support|carrier
+前驱体	precursor
+溶剂	solvent
+反应	reaction
+压力	pressure
+流速	flow rate
+质量	mass|weight
+体积	volume
+密度	density
+熔点	melting point
+沸点	boiling point
+电导率	conductivity
+电流密度	current density
+电位	potential
+过电位	overpotential
+稳定性	stability
+活性	activity
+样品	sample|specimen
+批次	batch|lot
+仪器	instrument|equipment
+校准	calibration|calibrate
+标准曲线	calibration curve|standard curve
+检测限	detection limit|lod
+定量限	quantification limit|loq
+误差	error|uncertainty
+标准偏差	standard deviation|sd
+平均值	mean|average
+重复	repeat|replicate
+规程	procedure|protocol|sop
+操作规程	standard operating procedure|sop|protocol
+方案	protocol|plan|scheme
+步骤	step|procedure
+安全	safety
+废液	waste
+储存	storage|store
+有效期	expiry|expiration|shelf life
+版本	version|revision|rev
+修订	revision|revised|amendment
+草稿	draft
+终稿	final
+撤回	withdrawn|retracted
+作废	obsolete|void|withdrawn
+替代	supersede|superseded|replace|replaced
+当前	current|latest
+别名	alias
+副本	copy|duplicate
+权限	permission|access
+受限	restricted
+作者	author
+负责人	owner|pi|responsible
+日期	date
+项目	project
+数据	data|dataset
+结果	result|results
+结论	conclusion
+方法	method|methods
+实验	experiment|experimental
+报告	report
+会议纪要	meeting minutes|minutes
+组会	group meeting
+论文	paper|manuscript|article
+专利	patent
+基金	grant|funding
+预算	budget
+引用	citation|reference
+附录	appendix|supplementary
+图	figure|fig
+表	table

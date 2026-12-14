@@ -1,0 +1,50 @@
+{
+  "case_id": "<copy case_id from case.json>",
+  "answers": [
+    {
+      "qid": "Q1",
+      "question": "<verbatim question>",
+      "status": "SUPPORTED",
+      "answer": "<direct answer; name the version used, e.g. 'per SOP v2 (current)'>",
+      "claims": [
+        {
+          "text": "<one atomic claim>",
+          "type": "fact",
+          "citations": [
+            {"sid": "F11.6", "quote": "<short verbatim substring of segment F11.6 containing the key value>"}
+          ]
+        },
+        {
+          "text": "<optional: the old value, explicitly labelled as superseded>",
+          "type": "history",
+          "citations": [{"sid": "F10.6", "quote": "<verbatim>"}]
+        }
+      ],
+      "missing": "",
+      "confidence": "high"
+    },
+    {
+      "qid": "Q2",
+      "question": "<verbatim question>",
+      "status": "NOT_IN_KB",
+      "answer": "知识库中没有关于 <topic> 的依据。已检索: <queries>; 覆盖检查显示 <terms> 不在任何可读文件中。",
+      "claims": [],
+      "missing": "需要 <document type / field>，例如 <who/where could provide it>",
+      "confidence": "high"
+    },
+    {
+      "qid": "Q3",
+      "question": "<verbatim question>",
+      "status": "BLOCKED",
+      "answer": "相关文件 <path> 存在但 <scanned without text | permission denied | restricted: PI only>，未使用其内容。",
+      "claims": [
+        {"text": "<file> is restricted per metadata", "type": "gap",
+         "citations": [{"sid": "F02.10", "quote": "access=restricted (PI only)"}]}
+      ],
+      "missing": "需要 <OCR / access approval from owner / readable copy>",
+      "confidence": "medium"
+    }
+  ],
+  "contract": {},
+  "limits": "Only files under the case library were searched; OCR not available for scanned pages."
+}
